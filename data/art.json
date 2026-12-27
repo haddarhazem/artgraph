@@ -1,0 +1,57 @@
+{
+  "mouvements": {
+    "Renaissance": "Mouvement né en Italie au XVe siècle, marqué par la perspective, l'anatomie et le retour à l'Antiquité.",
+    "Baroque": "Mouvement du XVIIe siècle caractérisé par les contrastes de lumière, le mouvement et l'intensité dramatique.",
+    "Impressionnisme": "Mouvement français des années 1870 qui cherche à saisir la lumière et l'instant par des touches visibles.",
+    "Post-impressionnisme": "Ensemble de courants de la fin du XIXe siècle qui dépassent l'impressionnisme par la couleur expressive et la structure."
+  },
+  "artistes": {
+    "Léonard de Vinci": {"mouvement": "Renaissance", "influence_par": [], "texte": "Peintre, ingénieur et savant toscan (1452-1519), maître du sfumato."},
+    "Sandro Botticelli": {"mouvement": "Renaissance", "influence_par": [], "texte": "Peintre florentin (vers 1445-1510), proche des Médicis, connu pour ses lignes gracieuses."},
+    "Raphaël": {"mouvement": "Renaissance", "influence_par": ["Léonard de Vinci"], "texte": "Peintre et architecte (1483-1520), auteur des fresques des Chambres du Vatican."},
+    "Johannes Vermeer": {"mouvement": "Baroque", "influence_par": [], "texte": "Peintre de Delft (1632-1675), célèbre pour ses scènes d'intérieur baignées d'une lumière douce."},
+    "Rembrandt": {"mouvement": "Baroque", "influence_par": ["Le Caravage"], "texte": "Peintre et graveur néerlandais (1606-1669), maître du clair-obscur et de l'autoportrait."},
+    "Le Caravage": {"mouvement": "Baroque", "influence_par": [], "texte": "Peintre italien (1571-1610) dont le ténébrisme violent a marqué toute l'Europe."},
+    "Claude Monet": {"mouvement": "Impressionnisme", "influence_par": [], "texte": "Peintre français (1840-1926), auteur de séries sur les nymphéas et les effets de lumière."},
+    "Auguste Renoir": {"mouvement": "Impressionnisme", "influence_par": ["Raphaël"], "texte": "Peintre français (1841-1919), connu pour ses scènes de loisirs et ses portraits lumineux."},
+    "Vincent van Gogh": {"mouvement": "Post-impressionnisme", "influence_par": ["Rembrandt", "Claude Monet"], "texte": "Peintre néerlandais (1853-1890) à la touche tourbillonnante et aux couleurs intenses."},
+    "Georges Seurat": {"mouvement": "Post-impressionnisme", "influence_par": ["Claude Monet"], "texte": "Peintre français (1859-1891), inventeur du pointillisme."},
+    "Paul Cézanne": {"mouvement": "Post-impressionnisme", "influence_par": ["Claude Monet"], "texte": "Peintre français (1839-1906), dont la construction par volumes annonce le cubisme."}
+  },
+  "musees": {
+    "Musée du Louvre": "Paris",
+    "Galerie des Offices": "Florence",
+    "Musées du Vatican": "Vatican",
+    "Mauritshuis": "La Haye",
+    "Rijksmuseum": "Amsterdam",
+    "Musée Marmottan Monet": "Paris",
+    "Musée d'Orsay": "Paris",
+    "National Gallery of Art": "Washington",
+    "MoMA": "New York",
+    "Musée Kröller-Müller": "Otterlo",
+    "Art Institute of Chicago": "Chicago",
+    "National Gallery": "Londres"
+  },
+  "oeuvres": {
+    "La Joconde": {"artiste": "Léonard de Vinci", "musee": "Musée du Louvre", "technique": "huile sur bois", "annee": "1503-1519", "image": "joconde.jpg", "clip": "the Mona Lisa, portrait of a smiling woman", "texte": "Portrait d'une femme au sourire énigmatique devant un paysage brumeux."},
+    "La Vierge aux rochers": {"artiste": "Léonard de Vinci", "musee": "Musée du Louvre", "technique": "huile sur toile", "annee": "1483-1486", "texte": "La Vierge, l'Enfant, saint Jean-Baptiste et un ange dans une grotte."},
+    "La Naissance de Vénus": {"artiste": "Sandro Botticelli", "musee": "Galerie des Offices", "technique": "tempera", "annee": "vers 1485", "image": "naissance_venus.jpg", "clip": "The Birth of Venus, a goddess standing on a sea shell", "texte": "La déesse arrive sur le rivage, debout dans une coquille."},
+    "Le Printemps": {"artiste": "Sandro Botticelli", "musee": "Galerie des Offices", "technique": "tempera", "annee": "vers 1480", "texte": "Figures mythologiques réunies dans un jardin d'orangers."},
+    "L'École d'Athènes": {"artiste": "Raphaël", "musee": "Musées du Vatican", "technique": "fresque", "annee": "1509-1511", "image": "ecole_athenes.jpg", "clip": "The School of Athens, philosophers gathered under arches", "texte": "Platon et Aristote entourés de philosophes sous une grande architecture."},
+    "La Jeune Fille à la perle": {"artiste": "Johannes Vermeer", "musee": "Mauritshuis", "technique": "huile sur toile", "annee": "vers 1665", "image": "jeune_fille_perle.jpg", "clip": "Girl with a Pearl Earring, girl wearing a blue turban", "texte": "Jeune femme au turban bleu qui se retourne, une perle à l'oreille."},
+    "La Laitière": {"artiste": "Johannes Vermeer", "musee": "Rijksmuseum", "technique": "huile sur toile", "annee": "vers 1658", "image": "laitiere.jpg", "clip": "The Milkmaid, a maid pouring milk in a kitchen", "texte": "Une servante verse du lait près d'une fenêtre."},
+    "La Ronde de nuit": {"artiste": "Rembrandt", "musee": "Rijksmuseum", "technique": "huile sur toile", "annee": "1642", "image": "ronde_nuit.jpg", "clip": "The Night Watch, a militia company of armed men", "texte": "Une compagnie de la garde civile se met en marche."},
+    "La Leçon d'anatomie du docteur Tulp": {"artiste": "Rembrandt", "musee": "Mauritshuis", "technique": "huile sur toile", "annee": "1632", "texte": "Un chirurgien explique la dissection d'un bras à ses confrères."},
+    "Le Souper à Emmaüs": {"artiste": "Le Caravage", "musee": "National Gallery", "technique": "huile sur toile", "annee": "1601", "texte": "Le Christ se révèle à deux disciples autour d'une table."},
+    "Impression, soleil levant": {"artiste": "Claude Monet", "musee": "Musée Marmottan Monet", "technique": "huile sur toile", "annee": "1872", "image": "impression_soleil_levant.jpg", "clip": "Impression, Sunrise, a hazy harbour with small boats and an orange sun", "texte": "Le port du Havre dans la brume, avec un soleil orange."},
+    "La Femme à l'ombrelle": {"artiste": "Claude Monet", "musee": "National Gallery of Art", "technique": "huile sur toile", "annee": "1875", "image": "femme_ombrelle.jpg", "clip": "Woman with a Parasol, a woman and a child on a grassy hill", "texte": "Camille et son fils Jean se promènent dans une prairie venteuse."},
+    "Coquelicots": {"artiste": "Claude Monet", "musee": "Musée d'Orsay", "technique": "huile sur toile", "annee": "1873", "texte": "Promeneurs dans un champ de fleurs rouges près d'Argenteuil."},
+    "Bal du moulin de la Galette": {"artiste": "Auguste Renoir", "musee": "Musée d'Orsay", "technique": "huile sur toile", "annee": "1876", "image": "moulin_galette.jpg", "clip": "Bal du moulin de la Galette, a crowd dancing at an outdoor ball", "texte": "Danseurs et buveurs dans une guinguette de Montmartre."},
+    "La Balançoire": {"artiste": "Auguste Renoir", "musee": "Musée d'Orsay", "technique": "huile sur toile", "annee": "1876", "texte": "Une jeune femme sur une balançoire sous une lumière tachetée."},
+    "La Nuit étoilée": {"artiste": "Vincent van Gogh", "musee": "MoMA", "technique": "huile sur toile", "annee": "1889", "image": "nuit_etoilee.jpg", "clip": "The Starry Night, a swirling night sky above a village", "texte": "Un ciel nocturne tourbillonnant au-dessus d'un village et d'un cyprès."},
+    "Terrasse du café le soir": {"artiste": "Vincent van Gogh", "musee": "Musée Kröller-Müller", "technique": "huile sur toile", "annee": "1888", "image": "terrasse_cafe.jpg", "clip": "Café Terrace at Night, a yellow lit café on a street at night", "texte": "Une terrasse éclairée de jaune sur une place d'Arles."},
+    "Un dimanche après-midi à l'île de la Grande Jatte": {"artiste": "Georges Seurat", "musee": "Art Institute of Chicago", "technique": "huile sur toile", "annee": "1884-1886", "image": "grande_jatte.jpg", "clip": "A Sunday on La Grande Jatte, pointillist park with people by the river", "texte": "Des Parisiens se reposent au bord de la Seine, peints par petits points."},
+    "Une baignade à Asnières": {"artiste": "Georges Seurat", "musee": "National Gallery", "technique": "huile sur toile", "annee": "1884", "texte": "Des ouvriers se détendent au bord de la Seine."},
+    "Les Joueurs de cartes": {"artiste": "Paul Cézanne", "musee": "Musée d'Orsay", "technique": "huile sur toile", "annee": "vers 1890-1895", "texte": "Deux hommes face à face jouent aux cartes à une table."}
+  }
+}
